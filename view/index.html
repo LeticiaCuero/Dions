@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dions</title>
+    <link rel="stylesheet" href="/css/index.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="header">
+            <img src="./assets/Logo.png" alt="Logo Dions" class="logo">
+            <nav>
+                <ul>
+                    <li><a href="#valores">Planos</a></li>
+                    <li><a href="#mapa">Sobre</a></li>
+                    <li><a href="#dados">Contatos</a></li>
+                    <li><a href="/login">Acesso</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="inicio" class="carrocel">
+            <img src="/assets/slide1.jpg" alt="Slide 1" class="carrocel-slide"
+                data-title="Transformando energia em dados!"
+                data-desc="A Dions é a pioneira em fornecimento de dados completos de energia solar com foco em localização e quantitativos que auxiliam a sua empresa." />
+            <img src="/assets/slide2.jpg" alt="Slide 2" class="carrocel-slide" data-title="Dados em tempo real"
+                data-desc="Com a Dions você pode saber a localização, quantidade e status atual de paineis solares no Brasil todo!" />
+            <img src="/assets/slide3.jpg" alt="Slide 3" class="carrocel-slide" data-title="Explorando as oportunidades"
+                data-desc="Fornecemos a possibilidade de ser capaz de identificar novas oportunidades de negócios com base em dados precisos." />
+            <div class="slide-caption" aria-hidden="true">
+                <div class="text-slide">
+                    <h2 class="slide-title" aria-live="polite"></h2>
+                    <p class="slide-desc"></p>
+                </div>
+            </div>
+            <div class="seta">
+                <a class="prev" onclick="plusSlides(-1)" aria-label="Slide anterior">&#10094;</a>
+                <a class="next" onclick="plusSlides(1)" aria-label="Próximo slide">&#10095;</a>
+            </div>
+        </section>
+        <section id="mapa" class="sobre">
+            <div class="map-layout">
+
+                <div class="side-cards left">
+                    <div class="side-card" id="left-top">
+                        <h4 class="side-card-title">O que é?</h4>
+                        <p class="side-card-text">Dions é um sistema de registro, monitoramento e análise de dados de
+                            energia solar instaladas por todo o país.</p>
+                    </div>
+                    <div class="side-card" id="left-bottom">
+                        <h4 class="side-card-title">Diferencial!</h4>
+                        <p class="side-card-text">Nós contabilizamos e mostramos a localização atual de cada painel; com
+                            esses dados entregamos informações como possíveis clientes, oportunidades e controle de
+                            qualidade.</p>
+                    </div>
+                </div>
+
+                <div class="map">
+                    <object data="/assets/brazil.svg" type="image/svg+xml" aria-label="Mapa do Brasil"></object>
+                    <div id="data-map"></div>
+                    <div id="map-tooltip" class="map-tooltip" aria-hidden="true" role="status"></div>
+                </div>
+
+                <div class="side-cards right">
+                    <div class="side-card" id="right-top">
+                        <h4 class="side-card-title">Por que a Dions?</h4>
+                        <p class="side-card-text">Atualmente nenhuma empresa no mercado é capaz ou está disposta a
+                            oferecer tudo que nossa empresa possui; somos a única nesse ramo em todo o Brasil.</p>
+                    </div>
+                    <div class="side-card" id="right-bottom">
+                        <h4 class="side-card-title">Crescimento!</h4>
+                        <p class="side-card-text">A energia solar é o segmento que mais vem crescendo nos últimos anos —
+                            mais de meio milhão de clientes só no estado de São Paulo. Com a Dions você pode saber
+                            exatamente onde cada um deles está.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+        <section id="valores" class="planos">
+            <div>
+                <h2>Planos</h2>
+                <div class="chart-container">
+                    <div class="chart-card">
+                        <h3>Básico</h3>
+                        <div class="price">R$ 00 / mês</div>
+                        <ul class="features">
+                            <li>Relatórios mensais</li>
+                            <li>Suporte por email</li>
+                            <li>Acesso a dashboards</li>
+                        </ul>
+                        <a href="#" class="btn">Assinar</a>
+                    </div>
+
+                    <div class="chart-card">
+                        <h3>Pro</h3>
+                        <div class="price">R$ 00 / mês</div>
+                        <ul class="features">
+                            <li>Relatórios semanais</li>
+                            <li>Suporte por chat</li>
+                            <li>Dados históricos completos</li>
+                        </ul>
+                        <a href="#" class="btn">Assinar</a>
+                    </div>
+
+                    <div class="chart-card">
+                        <h3>Empresa</h3>
+                        <div class="price">Sob consulta</div>
+                        <ul class="features">
+                            <li>Integração personalizada</li>
+                            <li>Suporte dedicado</li>
+                            <li>Relatórios sob demanda</li>
+                        </ul>
+                        <a href="#" class="btn">Contato</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer id="dados" class="contato">
+        <div class="box-icons">
+            <a href="#" class="icon-box" aria-label="Contato por chat">
+                <img src="/assets/fone.svg" alt="Ícone de chat">
+                <p>Chat</p>
+            </a>
+            <a href="#" class="icon-box" aria-label="Contato por WhatsApp">
+                <img src="/assets/whatsapp.svg" alt="Ícone de WhatsApp">
+                <p>WhatsApp</p>
+            </a>
+            <a href="#" class="icon-box" aria-label="Contato por Email">
+                <img src="/assets/email.svg" alt="Ícone de Email">
+                <p>Email</p>
+            </a>
+        </div>
+        <div class="footer-bottom">
+            <hr class="footer-separator" aria-hidden="true">
+            <div class="copyright">Dions todos os direitos reservados</div>
+        </div>
+    </footer>
+    <script src="/JS/index.js"></script>
+</body>
+
+</html>

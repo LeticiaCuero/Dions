@@ -1,0 +1,102 @@
+.cadastro{
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	background-color: var(--light-bg);
+	box-sizing: border-box;
+	padding: 1rem 0;
+	width: 100%;
+}
+
+.cadastro h1{
+	text-align: center;
+	font-size: 36px;
+	color: rgb(109, 109, 109);
+	text-shadow: 1px 1px 2px rgb(77, 182, 172);
+}
+
+.card{
+	background: linear-gradient(135deg, rgb(77, 182, 172) 0%, rgb(211, 211, 211) 100%);
+	-webkit-backdrop-filter: blur(8px);
+	backdrop-filter: blur(8px);
+	-webkit-background-clip: padding-box;
+	background-clip: padding-box;
+	padding: 2rem 1.75rem;
+	border-radius: 18px;
+	border: 1px solid rgba(255,255,255,0.18);
+	box-shadow: 0 8px 32px rgba(31, 38, 135, 0.12);
+	width: 340px;
+	max-width: 90vw;
+	text-align: left;
+}
+
+.card label{
+	display: block;
+	margin-bottom: 0.35rem;
+	font-weight: 600;
+	color: var(--text-dark);
+}
+
+.signup-form input{
+	width: 100%;
+	padding: 0.75rem;
+	margin-bottom: 1rem;
+	border: 1px solid var(--border);
+	border-radius: 20px;
+}
+
+.btn{
+	background-color: rgba(255, 255, 255, 0.4);
+	color: var(--text-dark);
+	padding: 0.85rem 1rem;
+	border-radius: 12px;
+	cursor: pointer;
+	width: 50%;
+	font-weight: 600;
+	display: block;
+	margin: 0.5rem auto 0;
+	border: solid 1px var(--border);
+}
+.btn:hover{
+	background-color: rgb(35, 100, 94, 0.7);
+	transform: translateY(-1px);
+}
+
+.extras{
+	margin-top: 1rem;
+	display: flex;
+	justify-content: space-between;
+	gap: 1rem;
+}
+.extras a{
+	font-size: 0.9rem;
+	color: var(--text-dark);
+	text-decoration: none;
+}
+.extras a:hover{
+	color: rgb(0, 49, 44);
+}
+
+.form-message{
+	color: var(--danger, #d9534f);
+	min-height: 1.2rem;
+	margin-bottom: 0.5rem;
+}
+
+@media (max-width: 420px){
+	.card{
+		padding: 1.25rem 1rem;
+		width: 92vw;
+		border-radius: 12px;
+	}
+	.cadastro h1{
+		font-size: 1.4rem;
+		margin-top: 1rem;
+	}
+	.btn{
+		padding: 0.75rem;
+		border-radius: 10px;
+	}
+}
+

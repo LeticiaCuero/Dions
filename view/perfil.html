@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Perfil</title>
+    <link rel="stylesheet" href="/css/global.css">
+    <link rel="stylesheet" href="/css/perfil.css">
+</head>
+
+<body class="pattern">
+    <header>
+        <img src="/assets/Logo.png" alt="Logo Dions" class="logo">
+        <div class="header-line"></div>
+        <img src="/assets/Menu.svg" alt="Menu" class="menu" id="menuToggle">
+    </header>
+
+    <aside id="sidebar">
+        <button id="close-btn">✕</button>
+        <nav>
+            <ul>
+                <li><a href="/main">Home</a></li>
+                <li><a href="/bi">BI</a></li>
+                <li><a href="/grafico">Gráficos</a></li>
+                <li><a href="/perfil">Perfil</a></li>
+            </ul>
+        </nav>
+        <div>
+            <button id="logoutBtn">Sair</button>
+        </div>
+    </aside>
+    <div id="sidebar-overlay"></div>
+
+    <main>
+        <div class="profile-card">
+            <section>
+                <div class="profile-left">
+                    <span class="avatar" id="pf-initials">U</span>
+                    <div class="plan-card">
+                        <h3>Plano: <span id="pf-plan">—</span></h3>
+                        <ul id="pf-benefits">
+                            <li>Nenhum benefício listado</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="profile-right">
+                    <h1>Perfil</h1>
+
+                    <div class="profile-row">
+                        <strong>Nome</strong>
+                        <div id="pf-name" class="profile-val">—</div>
+                    </div>
+                    <div class="profile-row">
+                        <strong>Empresa</strong>
+                        <div id="pf-company" class="profile-val">—</div>
+                    </div>
+                    <div class="profile-row">
+                        <strong>E-mail</strong>
+                        <div id="pf-email" class="profile-val">—</div>
+                    </div>
+                    <div class="profile-row">
+                        <strong>Senha</strong>
+                        <span id="password-text">••••••••</span>
+                        <button id="password-btn">Alterar senha</button>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <div class="support-card">
+            <h3>Suporte</h3>
+            <p>Precisa de ajuda? Entre em contato com nossa equipe de suporte.</p>
+            <div class="contacts">
+                <div>
+                    <strong>E-mail:</strong>
+                    <span>suporte@dions.com</span>
+                </div>
+            </div>
+            <button id="support-btn">Abrir Suporte</button>
+        </div>
+    </main>
+
+    <div class="password-modal">
+        <div>
+            <header>
+                <h2>Alterar senha</h2>
+                <button id="modal-close" data-close>✕</button>
+            </header>
+            <form class="modal-form">
+                <label>Senha atual</label>
+                <input id="input-password" type="password" required>
+
+                <label>Nova senha</label>
+                <input id="new-password" type="password" required>
+
+                <label>Confirmar nova senha</label>
+                <input id="confirm-password" type="password" required>
+
+                <div class="modal-actions">
+                    <button id="btn-confirm">Confirmar</button>
+                    <button id="btn-cancel" data-close>Cancelar</button>
+                </div>
+
+                <div id="modal-message" class="form-message"></div>
+            </form>
+        </div>
+    </div>
+
+    <footer></footer>
+    <script src="/JS/perfil.js"></script>
+    <script src="/JS/global.js"></script>
+</body>
+
+</html>
